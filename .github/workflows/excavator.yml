@@ -8,6 +8,6 @@ jobs:
     runs-on: windows-latest
     steps:
       - uses: actions/checkout@v4
-      - uses: ScoopInstaller/Excavator@main
+      - uses: ScoopInstaller/Excavator@master
         with:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
