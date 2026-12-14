@@ -1,0 +1,29 @@
+{
+    "version": "1.3.6",
+    "description": "Keeps audio devices active by preventing Windows from automatically suspending them.",
+    "homepage": "https://veg.by/projects/soundkeeper/",
+    "license": "MIT",
+    "architecture": {
+        "64bit": {
+            "url": "https://veg.by/files/winsoft/soundkeeper.7z",
+            "hash": "50373FFD393E3EDC7658528392AF51F63D9B83108C8F8C6A462BE4DD8280CD7B",
+            "bin": [
+                [
+                    "SoundKeeper64.exe",
+                    "soundkeeper"
+                ]
+            ]
+        }
+    },
+    "checkver": {
+        "url": "https://veg.by/projects/soundkeeper/",
+        "regex": "v([\\d.]+)"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://veg.by/files/winsoft/soundkeeper.7z"
+            }
+        }
+    }
+}
