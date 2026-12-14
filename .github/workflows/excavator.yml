@@ -1,13 +1,13 @@
 name: Excavator
 on:
   schedule:
-    - cron: '0 */6 * * *'
+    - cron: '0 12 * * *'
   workflow_dispatch:
 jobs:
   excavate:
-    runs-on: ubuntu-latest
+    runs-on: windows-latest
     steps:
       - uses: actions/checkout@v4
-      - uses: ScoopInstaller/Excavator@master
-        env:
+      - uses: ScoopInstaller/GithubActions@main
+        with:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
